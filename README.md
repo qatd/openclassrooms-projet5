@@ -11,7 +11,7 @@ MDD (Monde de Dév) est une plateforme permettant aux développeurs de s'abonner
 ### Prerequisites
 
 - Node.js 22+
-- npm ou yarn
+- pnpm
 - PostgreSQL
 
 ### Installation
@@ -19,7 +19,7 @@ MDD (Monde de Dév) est une plateforme permettant aux développeurs de s'abonner
 ```bash
 git clone <repository-url>
 cd P5-DFSJS
-npm install
+pnpm install
 ```
 
 ### Base de données (Docker)
@@ -53,14 +53,14 @@ AUTH_URL="http://localhost:3000"
 
 3. Initialiser la base de données :
 ```bash
-npx prisma generate
-npx prisma db push
+pnpm prisma generate
+pnpm prisma db push
 ```
 
 ### Lancement
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 L'application sera accessible sur [http://localhost:3000](http://localhost:3000).
